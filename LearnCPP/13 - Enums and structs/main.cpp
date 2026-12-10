@@ -49,6 +49,9 @@ void print(const Triad<T>& triad) {
                 << ']';
 }
 
+template <typename T>           // for c++17
+Triad(T, T, T) -> Triad<T>;
+
 int main() {
     // Monster Torg{ Monster::ogre, "Torg", 145 };
     // Monster Blurp{ Monster::slime, "Blurp", 23 };
